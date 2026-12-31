@@ -1,0 +1,33 @@
+{
+  "name": "infoserver-node",
+  "version": "0.1.0",
+  "description": "HTTP server of Infoserver, a community portal framework (Fastify, PostgreSQL)",
+  "author": "Franz Vater <FranzVater@videt.de>",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/FranzVater/infoserver-node.git"
+  },
+  "homepage": "https://github.com/FranzVater/infoserver-node#readme",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.102.0",
+    "@fastify/formbody": "^9.0.0",
+    "@fastify/multipart": "^10.1.2",
+    "fastify": "^5.12.5",
+    "mailparser": "^3.9.10",
+    "nodemailer": "^10.6.11",
+    "pdf-lib": "^1.17.1",
+    "pg": "^8",
+    "playwright": "^1.63.0",
+    "tinymce": "~7.9.3"
+  }
+}

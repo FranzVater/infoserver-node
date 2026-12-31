@@ -1,0 +1,8 @@
+node_modules/
+log/
+*.log
+instance.conf
+tmp/
+
+# Kanal-Skripte der Terminverwaltung: Symlinks, die install.sh von infoserver-mod-events anlegt
+tools/publish_*
