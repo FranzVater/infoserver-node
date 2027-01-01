@@ -30,7 +30,7 @@ files resolve `../lib/…` inside infoserver-base and `node_modules` from this d
 - PostgreSQL 14 or later
 - Apache 2 with `mod_proxy` as reverse proxy (production); the server listens on
   `127.0.0.1:3001` only
-- Optional: Playwright/Chromium for PDF export, an Anthropic API key for the AI assistant
+- Optional: Playwright/Chromium for PDF export
 
 ## Setup
 
