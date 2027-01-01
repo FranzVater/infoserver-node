@@ -6,6 +6,12 @@ Licensed under Apache 2.0.
 
 One server process serves exactly one instance (one portal with its own content and database).
 
+## Install on a new server
+
+You do not need to clone this repo by hand: `setup_server.sh` sets up a fresh Ubuntu 26.04 server
+completely, see
+[Install on a new server](https://github.com/FranzVater/infoserver-instance-template#install-on-a-new-server).
+
 ## How it fits together
 
 | Repo | Purpose |
